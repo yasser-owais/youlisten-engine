@@ -1,0 +1,7 @@
+{
+  "code": 20261123,
+  "version": "2026.11.23",
+  "file": "yt_dlp_2026.11.23.zip",
+  "sha256": "ab811a1b3574997bfd6ffc0be76a2639395fe07159a9755a543b951fc9e9c847",
+  "sig": "MEQCIG3AVrWJL5X+ez8fKKrETaNSYWxwznmD1yjDRhPJ6DzjAiBQTekJ0sypRnuv0igS5cnm4h4z/2JDuEs48tkkHrEHfg=="
+}
